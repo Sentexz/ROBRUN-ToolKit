@@ -2,9 +2,9 @@
 
 # SENTEX TOOLKIT
 
-### ROBRUN SPOOFER [EAC]
+### Windows Hardware Identity & System Maintenance Toolkit
 
-**Spoofer · Cleaner · Cheats soon...**
+**Crimson interface · Desktop workspace · System utilities**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-252525?style=for-the-badge&logo=windows&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
